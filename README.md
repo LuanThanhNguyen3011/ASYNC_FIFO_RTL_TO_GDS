@@ -161,17 +161,7 @@ Flow:
 - Routing
 - Optimization
 
-Example Floorplan
 
-![Floorplan](docs/images/floorplan.png)
-
-Placement
-
-![Placement](docs/images/placement.png)
-
-Routing
-
-![Routing](docs/images/routing.png)
 
 ---
 
@@ -188,17 +178,7 @@ Result
 
 ✔ No Connectivity Violations
 
----
 
-# GDSII Generation
-
-Final layout exported successfully.
-
-Example Layout
-
-![Layout](docs/images/layout.png)
-
----
 
 # Tools Used
 
