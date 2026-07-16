@@ -131,10 +131,6 @@ Simulation includes:
 - FIFO Empty Detection
 - Independent Read/Write Clocks
 
-Example waveform:
-
-![Waveform](docs/images/waveform.png)
-
 ---
 
 # RTL Synthesis
